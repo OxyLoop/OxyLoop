@@ -14,17 +14,6 @@
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-Hi! I'm **Arda**, a software developer passionate about building creative and practical solutions. I enjoy working across different domains — from web development to game mechanics — always looking for interesting problems to solve.
-
-- 🔭 Currently working on personal and academic projects
-- 🌱 Always learning and experimenting with new technologies
-- 📬 Reach me at **ardasari4859@gmail.com**
-
----
 
 ## 🛠️ Tech Stack
 
